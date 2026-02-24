@@ -1,0 +1,8 @@
+{
+  "name": "Site Monitor",
+  "short_name": "SiteApp",
+  "start_url": "http://31.130.151.25:3000",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000"
+}
